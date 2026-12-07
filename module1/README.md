@@ -2,8 +2,8 @@
 
 ## Module Overview
 This module covers the following Lessons:
-- **Lesson 1: Introduction to Java**: [Brief description]
-- **Lesson 2: Why Object-Oriented Programming?**: [Brief description]
+- **Lesson 1:**: Introduction to Java
+- **Lesson 2:**: Why Object-Oriented Programming?
 
 ## Learning Objectives
 By the end of this module, you should be able to:

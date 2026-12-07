@@ -1,16 +1,14 @@
-# Module [Module Number or Name]
+# Module 2
 
 ## Module Overview
 This module covers the following topics:
-- **Topic 1**: [Brief description]
-- **Topic 2**: [Brief description]
-- **Topic 3**: [Brief description]
+- **Lesson 3**: Back to Basics
+- **Lesson 4**: Using Predefined Classes
+- **Lesson 5**: HW01 - Intro to Variables and Operations
 
 ## Learning Objectives
 By the end of this module, you should be able to:
-1. [Skill/Concept 1]
-2. [Skill/Concept 2]
-3. [Skill/Concept 3]
+1. Understand how the following fundamental programming concepts are manifested in Java: whitespace, commenting, errors, variables, types, expressions, and casting.
 
 ## Directory Structure
 - `notebooks/`: Jupyter notebooks with practical examples and exercises.
